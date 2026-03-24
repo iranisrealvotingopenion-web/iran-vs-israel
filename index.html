@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Iran vs Israel Voting</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial;
+    }
+    h1 {
+      margin-top: 20px;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      margin: 10px;
+      border: none;
+      cursor: pointer;
+    }
+    .iran {
+      background: green;
+      color: white;
+    }
+    .israel {
+      background: blue;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>🔥 Iran vs Israel</h1>
+<p>Vote Now – Let the World Decide</p>
+
+<button class="iran" onclick="voteIran()">Vote Iran</button>
+<button class="israel" onclick="voteIsrael()">Vote Israel</button>
+
+<h2 id="result">Iran: 0 | Israel: 0</h2>
+
+<script>
+let iran = 0;
+let israel = 0;
+
+function voteIran() {
+  iran++;
+  update();
+}
+
+function voteIsrael() {
+  israel++;
+  update();
+}
+
+function update() {
+  document.getElementById("result").innerText =
+    "Iran: " + iran + " | Israel: " + israel;
+}
+</script>
+
+</body>
+</html>
